@@ -7,6 +7,10 @@ Lessons 1 to 3 and 5 run in two modes (lesson 4 is arithmetic only and needs no 
 - **Replay** (default): shows real responses recorded from the providers. Needs no key and costs nothing.
 - **Live**: sends two small requests with your own key and shows what comes back.
 
+## Who this guide is for
+
+This guide suits developers who call the Anthropic or OpenAI APIs and want to understand prompt caching and cut what it costs them. You need basic Python and a sense of what an API request and response look like. Replay mode needs no API key, so you can work through the lessons without an account.
+
 ## Try it in your browser
 
 These open each lesson on [molab](https://molab.marimo.io) running in WebAssembly. Nothing to install. The table below follows `main`, so it always shows the latest lessons.
